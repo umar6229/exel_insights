@@ -1,0 +1,9 @@
+.gridContainer {
+  @apply w-full;
+  height: var(--grid-height);
+}
+
+/* Theme classes */
+.gridContainer {
+  @apply ag-theme-alpine;
+}
